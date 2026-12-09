@@ -1,4 +1,2 @@
 # Introduction
 About Me
-
-<Pronouns>
